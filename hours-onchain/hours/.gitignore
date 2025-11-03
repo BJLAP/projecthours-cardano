@@ -1,6 +1,11 @@
-# Aiken compilation artifacts
-artifacts/
-# Aiken's project working directory
+# Aiken build artifacts
 build/
-# Aiken's default documentation export
-docs/
+plutus.json/
+lib/
+env/
+
+
+# VSCode settings
+.vscode/
+*.log
+
