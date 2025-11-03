@@ -1,0 +1,100 @@
+{
+  "preamble": {
+    "title": "projecthours/hours",
+    "description": "Aiken contracts for project 'projecthours/hours'",
+    "version": "0.0.0",
+    "plutusVersion": "v3",
+    "compiler": {
+      "name": "Aiken",
+      "version": "v1.1.19+e525483"
+    },
+    "license": "Apache-2.0"
+  },
+  "validators": [
+    {
+      "title": "hourspolicy.hourspolicy.mint",
+      "redeemer": {
+        "title": "r",
+        "schema": {
+          "$ref": "#/definitions/hourspolicy~1TimesheetRedeemer"
+        }
+      },
+      "parameters": [
+        {
+          "title": "issuer_pkh",
+          "schema": {
+            "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+          }
+        }
+      ],
+      "compiledCode": "59013c010100229800aba2aba1aab9faab9eaab9dab9a9bae002488888896600264653001300800198041804800cdc3a400130080024888966002600460126ea800e26644b30013004300b375400d1323298009bae30100019808800cdd698080012444b30013014002899192cc004c02c0062b3001301337540050088b20288acc004cdc3a400400315980098099baa00280445901445901120223011375400260260051640483010001300c375400d1640286eb8c030c028dd50018992cc004cdc4240006eb4c034c02cdd5002c566002600201113001375c601a601c60166ea8016294100945282012232330010013758601c601e601e601e601e601e601e601e601e60186ea800c896600200314a115980099b8f375c601e00200714a31330020023010001402c807229410080c020004c010dd5004452689b2b200401",
+      "hash": "821d00c6dbeb2e4b5bd471614075fae4b24ca42a26ecff0f65778e8d"
+    },
+    {
+      "title": "hourspolicy.hourspolicy.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "parameters": [
+        {
+          "title": "issuer_pkh",
+          "schema": {
+            "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+          }
+        }
+      ],
+      "compiledCode": "59013c010100229800aba2aba1aab9faab9eaab9dab9a9bae002488888896600264653001300800198041804800cdc3a400130080024888966002600460126ea800e26644b30013004300b375400d1323298009bae30100019808800cdd698080012444b30013014002899192cc004c02c0062b3001301337540050088b20288acc004cdc3a400400315980098099baa00280445901445901120223011375400260260051640483010001300c375400d1640286eb8c030c028dd50018992cc004cdc4240006eb4c034c02cdd5002c566002600201113001375c601a601c60166ea8016294100945282012232330010013758601c601e601e601e601e601e601e601e601e60186ea800c896600200314a115980099b8f375c601e00200714a31330020023010001402c807229410080c020004c010dd5004452689b2b200401",
+      "hash": "821d00c6dbeb2e4b5bd471614075fae4b24ca42a26ecff0f65778e8d"
+    }
+  ],
+  "definitions": {
+    "Int": {
+      "dataType": "integer"
+    },
+    "aiken/crypto/VerificationKeyHash": {
+      "title": "VerificationKeyHash",
+      "dataType": "bytes"
+    },
+    "hourspolicy/Action": {
+      "title": "Action",
+      "anyOf": [
+        {
+          "title": "Approve",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": []
+        },
+        {
+          "title": "Revoke",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": []
+        }
+      ]
+    },
+    "hourspolicy/TimesheetRedeemer": {
+      "title": "TimesheetRedeemer",
+      "anyOf": [
+        {
+          "title": "TimesheetRedeemer",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "minutes",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "approver_pkh",
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            },
+            {
+              "title": "action",
+              "$ref": "#/definitions/hourspolicy~1Action"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

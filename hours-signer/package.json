@@ -1,0 +1,19 @@
+{
+  "name": "hours-signer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@dcspark/cardano-multiplatform-lib-nodejs": "^6.2.0",
+    "@emurgo/cardano-serialization-lib-nodejs": "^15.0.1",
+    "express": "^5.1.0",
+    "lucid-cardano": "^0.10.11"
+  }
+}

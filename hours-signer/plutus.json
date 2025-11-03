@@ -1,0 +1,152 @@
+{
+  "preamble": {
+    "title": "projecthours/hours",
+    "description": "Aiken contracts for project 'projecthours/hours'",
+    "version": "0.0.0",
+    "plutusVersion": "v3",
+    "compiler": {
+      "name": "Aiken",
+      "version": "v1.1.19+e525483"
+    },
+    "license": "Apache-2.0"
+  },
+  "validators": [
+    {
+      "title": "anchor.anchor.spend",
+      "datum": {
+        "title": "_datum",
+        "schema": {
+          "$ref": "#/definitions/Data"
+        }
+      },
+      "redeemer": {
+        "title": "_redeemer",
+        "schema": {
+          "$ref": "#/definitions/Data"
+        }
+      },
+      "compiledCode": "585c01010029800aba2aba1aab9eaab9dab9a4888896600264653001300600198031803800cc0180092225980099b8748008c01cdd500144c8cc892898050009805180580098041baa0028b200c180300098019baa0068a4d13656400401",
+      "hash": "d27ccc13fab5b782984a3d1f99353197ca1a81be069941ffc003ee75"
+    },
+    {
+      "title": "anchor.anchor.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "compiledCode": "585c01010029800aba2aba1aab9eaab9dab9a4888896600264653001300600198031803800cc0180092225980099b8748008c01cdd500144c8cc892898050009805180580098041baa0028b200c180300098019baa0068a4d13656400401",
+      "hash": "d27ccc13fab5b782984a3d1f99353197ca1a81be069941ffc003ee75"
+    },
+    {
+      "title": "hourspolicy.hourspolicy.mint",
+      "redeemer": {
+        "title": "r",
+        "schema": {
+          "$ref": "#/definitions/hourspolicy~1TimesheetRedeemer"
+        }
+      },
+      "parameters": [
+        {
+          "title": "asset_name",
+          "schema": {
+            "$ref": "#/definitions/ByteArray"
+          }
+        },
+        {
+          "title": "issuer_pkh",
+          "schema": {
+            "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+          }
+        }
+      ],
+      "compiledCode": "5903200101002229800aba2aba1aab9faab9eaab9dab9a9bae0039bae0024888888896600264653001300900198049805000cdc3a400130090024888966002600460146ea800e26464b30013004300c375400d13232323298009bae3013001980a000cdd718098024dd69809801cdd71809801244444b30013019004899192cc004c03c0062b30013018375400500c8b20328acc004cdc3a4004003159800980c1baa002806459019459016202c30163754002603000916405c301300130120013011001300d375400d16402c26464b300198009800805528528a0188a50899912cc0066002660026eb0c048c040dd500212cc004c020c040dd5180998089baa301330113754600660226ea80062942294500f528528a01c8a508acc006600260066eb8c048c04cc04cc04cc040dd5004d28528a01c8a508acc004cdc49bad3002301037540129000452844c8c966003300159800980498089baa30023012375401713370e0026eb4c010c048dd5005c4cdc380099b8148000dd6980218091baa00b40414a14a2808229422b30013370e900118089baa30023012375401714a3132330043758600260266ea801c8c966002601860286ea8006266e3cdd7180b980a9baa001375c6006602a6ea803a2941013180b180a1baa3016301437540024602a602c602c002808101019199119801001000912cc00400600713233225980099b910140028acc004cdc780a0014400600c80aa26600a00a603400880a8dd7180a0009bad3015001301600140546464660020026eacc010c050dd5004112cc00400600713233225980099b9100d0028acc004cdc78068014400600c80b226600a00a603600880b0dd7180a8009bab301600130170014058297adef6c601480008c04cc050c050c050c05000500e201c403846022602400244646600200200644b30010018a508acc004c00cc0500062946266004004602a00280810132018232330010013758602260246024602460246024602460246024601e6ea800c896600200314a115980099b8f375c602400200714a3133002002301300140388088c038c030dd50011bae300d300b3754007164024300900130053754013149a26cac8019",
+      "hash": "cfc5f89c3c9b15f5a021bdd5d96e654604f10b81eb852a2a88d84da3"
+    },
+    {
+      "title": "hourspolicy.hourspolicy.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "parameters": [
+        {
+          "title": "asset_name",
+          "schema": {
+            "$ref": "#/definitions/ByteArray"
+          }
+        },
+        {
+          "title": "issuer_pkh",
+          "schema": {
+            "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+          }
+        }
+      ],
+      "compiledCode": "5903200101002229800aba2aba1aab9faab9eaab9dab9a9bae0039bae0024888888896600264653001300900198049805000cdc3a400130090024888966002600460146ea800e26464b30013004300c375400d13232323298009bae3013001980a000cdd718098024dd69809801cdd71809801244444b30013019004899192cc004c03c0062b30013018375400500c8b20328acc004cdc3a4004003159800980c1baa002806459019459016202c30163754002603000916405c301300130120013011001300d375400d16402c26464b300198009800805528528a0188a50899912cc0066002660026eb0c048c040dd500212cc004c020c040dd5180998089baa301330113754600660226ea80062942294500f528528a01c8a508acc006600260066eb8c048c04cc04cc04cc040dd5004d28528a01c8a508acc004cdc49bad3002301037540129000452844c8c966003300159800980498089baa30023012375401713370e0026eb4c010c048dd5005c4cdc380099b8148000dd6980218091baa00b40414a14a2808229422b30013370e900118089baa30023012375401714a3132330043758600260266ea801c8c966002601860286ea8006266e3cdd7180b980a9baa001375c6006602a6ea803a2941013180b180a1baa3016301437540024602a602c602c002808101019199119801001000912cc00400600713233225980099b910140028acc004cdc780a0014400600c80aa26600a00a603400880a8dd7180a0009bad3015001301600140546464660020026eacc010c050dd5004112cc00400600713233225980099b9100d0028acc004cdc78068014400600c80b226600a00a603600880b0dd7180a8009bab301600130170014058297adef6c601480008c04cc050c050c050c05000500e201c403846022602400244646600200200644b30010018a508acc004c00cc0500062946266004004602a00280810132018232330010013758602260246024602460246024602460246024601e6ea800c896600200314a115980099b8f375c602400200714a3133002002301300140388088c038c030dd50011bae300d300b3754007164024300900130053754013149a26cac8019",
+      "hash": "cfc5f89c3c9b15f5a021bdd5d96e654604f10b81eb852a2a88d84da3"
+    }
+  ],
+  "definitions": {
+    "ByteArray": {
+      "dataType": "bytes"
+    },
+    "Data": {
+      "title": "Data",
+      "description": "Any Plutus data."
+    },
+    "Int": {
+      "dataType": "integer"
+    },
+    "aiken/crypto/VerificationKeyHash": {
+      "title": "VerificationKeyHash",
+      "dataType": "bytes"
+    },
+    "hourspolicy/Action": {
+      "title": "Action",
+      "anyOf": [
+        {
+          "title": "Approve",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": []
+        },
+        {
+          "title": "Revoke",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": []
+        }
+      ]
+    },
+    "hourspolicy/TimesheetRedeemer": {
+      "title": "TimesheetRedeemer",
+      "anyOf": [
+        {
+          "title": "TimesheetRedeemer",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "timesheet_hash",
+              "$ref": "#/definitions/ByteArray"
+            },
+            {
+              "title": "minutes",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "employee_pkh",
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            },
+            {
+              "title": "approver_pkh",
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            },
+            {
+              "title": "action",
+              "$ref": "#/definitions/hourspolicy~1Action"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
